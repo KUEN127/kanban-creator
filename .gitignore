@@ -136,6 +136,3 @@ dist
 .pnp.*
 
 scratch
-
-# Data folder used for actual board creator
-data/
