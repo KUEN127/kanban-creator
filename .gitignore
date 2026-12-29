@@ -138,4 +138,4 @@ dist
 scratch
 
 # Data folder used for actual board creator
-./data
+data/
