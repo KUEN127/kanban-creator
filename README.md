@@ -35,7 +35,7 @@ pnpm start
 
 ## Use this tool for other projects
 
-Create or rename [./data-example](./data-example) with [./data](./data)
+Use [./data](./data) for actual creation.
 
 - The sample stories are in the [./data-example](./data-example) folder as markdown files.
   - Sample epics are in [./data-example/epics/](./data-example/epics/)
