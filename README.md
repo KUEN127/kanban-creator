@@ -35,9 +35,11 @@ pnpm start
 
 ## Use this tool for other projects
 
-- The stories are in the [./data](./data) folder as markdown files.
-  - Epics are in [./data/epics/](./data/epics/)
-  - User stories are in [./data/stories/](./data/stories/)
+Create or rename [./data-example](./data-example) with [./data](./data)
+
+- The sample stories are in the [./data-example](./data-example) folder as markdown files.
+  - Sample epics are in [./data-example/epics/](./data-example/epics/)
+  - Sample user stories are in [./data-example/stories/](./data-example/stories/)
     - Each story file name should start with the corresponding epic story number.
-- The priority / order of stories on the board is in [./data/priority.json](./data/priority.json)
+- The priority / order of stories on the board is in [./data-example/priority.json](./data-example/priority.json)
 - The code in [./src/index.ts](./src/index.ts) reads the markdown files in and creates the labels, issues and project cards accordingly.
